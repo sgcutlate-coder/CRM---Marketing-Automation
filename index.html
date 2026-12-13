@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketAuto CRM — Marketing Automation System (WD-CRM-005)</title>
+  <meta name="description" content="Marketing Automation System CRM for managing email campaigns, templates, subscribers, automation workflows, landing pages, analytics, and ROI reports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Mobile Sidebar Backdrop -->
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ==================== SIDEBAR NAVIGATION ==================== -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <a href="#dashboard" class="brand" data-nav="dashboard">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 11l18-5v12L3 14v-3z" />
+              <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+            </svg>
+          </span>
+          <div class="brand-text">
+            <span class="brand-name">MarketAuto</span>
+            <span class="brand-tag">CRM · WD-CRM-005</span>
+          </div>
+        </a>
+        <button id="sidebar-close-btn" class="icon-btn mobile-only" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+        <ul class="nav-links">
+          <li>
+            <a href="#dashboard" class="nav-link active" data-nav="dashboard">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="#campaigns" class="nav-link" data-nav="campaigns">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+              <span>Campaigns</span>
+              <span id="badge-campaigns" class="nav-badge">0</span>
+            </a>
+          </li>
+          <li>
+            <a href="#templates" class="nav-link" data-nav="templates">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+              <span>Email Templates</span>
+            </a>
+          </li>
+          <li>
+            <a href="#subscribers" class="nav-link" data-nav="subscribers">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>Subscribers</span>
+              <span id="badge-subscribers" class="nav-badge">0</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-group-label">Automation &amp; Growth</div>
+        <ul class="nav-links">
+          <li>
+            <a href="#analytics" class="nav-link" data-nav="analytics">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span>Campaign Analytics</span>
+            </a>
+          </li>
+          <li>
+            <a href="#workflows" class="nav-link" data-nav="workflows">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9"/><line x1="12" y1="12" x2="12" y2="15"/></svg>
+              <span>Automation Workflows</span>
+            </a>
+          </li>
+          <li>
+            <a href="#landing-pages" class="nav-link" data-nav="landing-pages">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              <span>Landing Pages</span>
+            </a>
+          </li>
+          <li>
+            <a href="#reports" class="nav-link" data-nav="reports">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Reports &amp; ROI</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-group-label">Account</div>
+        <ul class="nav-links">
+          <li>
+            <a href="#user-management" class="nav-link" data-nav="user-management">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span>User Management</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card" id="sidebar-user-card">
+          <div class="avatar-circle" id="sidebar-avatar">DA</div>
+          <div class="sidebar-user-info">
+            <div class="sidebar-user-name" id="sidebar-user-name">Alex Rivera</div>
+            <div class="sidebar-user-role" id="sidebar-user-role">Marketing Lead</div>
+          </div>
+          <button class="icon-btn" id="open-auth-btn" title="Switch Account / Sign In" aria-label="Account login or register">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN WORKSPACE ==================== -->
+    <div class="main-wrapper">
+      <!-- Top Navigation Bar -->
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open navigation menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+          <div>
+            <h1 id="page-title" class="page-title">Dashboard</h1>
+            <p id="page-subtitle" class="page-subtitle">Real-time campaign metrics &amp; audience growth</p>
+          </div>
+        </div>
+
+        <div class="top-bar-right">
+          <div class="global-search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="global-search" class="global-search" placeholder="Search campaigns, subscribers, templates..." aria-label="Global search" />
+          </div>
+
+          <button id="theme-toggle-btn" class="icon-btn" title="Toggle Dark Mode" aria-label="Toggle dark mode">
+            <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg id="theme-icon-sun" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+
+          <div class="notif-wrap">
+            <button id="notif-btn" class="icon-btn" title="Activity Notifications" aria-label="Notifications">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span id="notif-dot" class="notif-dot"></span>
+            </button>
+            <div id="notif-popover" class="popover hidden" role="dialog" aria-label="Recent Activity">
+              <div class="popover-header">
+                <strong>Recent Activity</strong>
+                <button id="clear-notif-btn" class="btn-link">Clear</button>
+              </div>
+              <ul id="notif-list" class="notif-list"></ul>
+            </div>
+          </div>
+
+          <button id="top-new-campaign-btn" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span class="btn-label">New Campaign</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Sections -->
+      <main class="main-content">
+
+        <!-- ========== 1. DASHBOARD ========== -->
+        <section id="dashboard" class="view-section active">
+          <div class="kpi-grid" id="dashboard-kpis"></div>
+
+          <div class="charts-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Email Performance Trend</h2>
+                  <p class="card-subtitle">Open rate vs. click-through rate across campaigns</p>
+                </div>
+                <span class="pill pill-red">Live Metrics</span>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-email-performance" height="240"></canvas>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Subscriber Growth</h2>
+                  <p class="card-subtitle">Monthly active list expansion &amp; segments</p>
+                </div>
+                <span class="pill pill-neutral" id="dash-active-subs-pill">0 Active</span>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-subscriber-growth" height="240"></canvas>
+              </div>
+            </article>
+          </div>
+
+          <div class="dashboard-bottom-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Recent Campaigns</h2>
+                  <p class="card-subtitle">Quick status &amp; engagement overview</p>
+                </div>
+                <button class="btn btn-ghost btn-sm" data-goto="campaigns">View All →</button>
+              </div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Campaign</th>
+                      <th>Status</th>
+                      <th>Audience</th>
+                      <th>Open Rate</th>
+                      <th>Click Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dashboard-recent-campaigns"></tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Quick Actions &amp; Automation</h2>
+                  <p class="card-subtitle">Jump straight into key CRM tasks</p>
+                </div>
+              </div>
+              <div class="quick-actions-grid">
+                <button class="quick-action-tile" id="qa-create-campaign">
+                  <span class="qa-icon">📢</span>
+                  <strong>Launch Campaign</strong>
+                  <small>Schedule or send an email blast</small>
+                </button>
+                <button class="quick-action-tile" id="qa-create-template">
+                  <span class="qa-icon">✉️</span>
+                  <strong>Design Template</strong>
+                  <small>Visual blocks or custom HTML</small>
+                </button>
+                <button class="quick-action-tile" id="qa-add-subscriber">
+                  <span class="qa-icon">👥</span>
+                  <strong>Add Subscribers</strong>
+                  <small>Single entry or CSV import</small>
+                </button>
+                <button class="quick-action-tile" id="qa-create-workflow">
+                  <span class="qa-icon">⚡</span>
+                  <strong>Build Workflow</strong>
+                  <small>Welcome or cart recovery flow</small>
+                </button>
+              </div>
+              <div class="active-workflows-mini" id="dashboard-workflows-mini"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ========== 2. CAMPAIGN MANAGEMENT ========== -->
+        <section id="campaigns" class="view-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-left">
+              <div class="input-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="campaign-search" class="form-control" placeholder="Search campaigns by name or audience..." />
+              </div>
+              <select id="campaign-status-filter" class="form-control" aria-label="Filter by status">
+                <option value="all">All Statuses</option>
+                <option value="draft">📝 Draft</option>
+                <option value="scheduled">📤 Scheduled</option>
+                <option value="in-progress">🔄 In Progress</option>
+                <option value="completed">✅ Completed</option>
+                <option value="cancelled">❌ Cancelled</option>
+              </select>
+              <select id="campaign-type-filter" class="form-control" aria-label="Filter by type">
+                <option value="all">All Types</option>
+                <option value="Email Campaign">Email Campaign</option>
+                <option value="Newsletter">Newsletter</option>
+                <option value="Product Launch">Product Launch</option>
+                <option value="Promotional">Promotional</option>
+                <option value="Drip Sequence">Drip Sequence</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <button id="create-campaign-btn" class="btn btn-primary">+ Create Campaign</button>
+            </div>
+          </div>
+
+          <div class="status-pills-bar" id="campaign-status-summary"></div>
+
+          <article class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Campaign Name</th>
+                    <th>Type</th>
+                    <th>Status</th>
+                    <th>Audience Segment</th>
+                    <th>Send Date</th>
+                    <th>Open / Click</th>
+                    <th>A/B Test</th>
+                    <th class="text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="campaigns-table-body"></tbody>
+              </table>
+            </div>
+            <div id="campaigns-empty" class="empty-state hidden">
+              <p>No campaigns match your current filters.</p>
+              <button class="btn btn-outline btn-sm" id="reset-campaign-filters">Reset Filters</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- ========== 3. EMAIL TEMPLATES ========== -->
+        <section id="templates" class="view-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-left">
+              <div class="input-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="template-search" class="form-control" placeholder="Search templates by name or subject..." />
+              </div>
+              <select id="template-category-filter" class="form-control" aria-label="Filter template category">
+                <option value="all">All Categories</option>
+                <option value="Promotional">Promotional</option>
+                <option value="Welcome">Welcome</option>
+                <option value="Newsletter">Newsletter</option>
+                <option value="Cart Recovery">Cart Recovery</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <button id="create-template-btn" class="btn btn-primary">+ New Template</button>
+            </div>
+          </div>
+
+          <div id="templates-grid" class="cards-grid"></div>
+        </section>
+
+        <!-- ========== 4. SUBSCRIBER LIST ========== -->
+        <section id="subscribers" class="view-section">
+          <div class="segment-chips-bar" id="segment-chips-bar"></div>
+
+          <div class="section-toolbar card">
+            <div class="toolbar-left">
+              <div class="input-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="subscriber-search" class="form-control" placeholder="Search name, email, or segment..." />
+              </div>
+              <select id="subscriber-status-filter" class="form-control" aria-label="Filter subscriber status">
+                <option value="all">All Statuses</option>
+                <option value="active">Active</option>
+                <option value="unsubscribed">Unsubscribed</option>
+                <option value="bounced">Bounced</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <button id="import-subscribers-btn" class="btn btn-outline">Import CSV</button>
+              <button id="export-subscribers-btn" class="btn btn-outline">Export CSV</button>
+              <button id="add-subscriber-btn" class="btn btn-primary">+ Add Subscriber</button>
+            </div>
+          </div>
+
+          <article class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Subscriber</th>
+                    <th>Email</th>
+                    <th>Segment</th>
+                    <th>Status</th>
+                    <th>Engagement</th>
+                    <th>Subscribed Date</th>
+                    <th class="text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="subscribers-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ========== 5. CAMPAIGN ANALYTICS ========== -->
+        <section id="analytics" class="view-section">
+          <div class="kpi-grid" id="analytics-kpis"></div>
+
+          <div class="charts-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Campaign Engagement Comparison</h2>
+                  <p class="card-subtitle">Open rate, click rate, and conversion rate per campaign</p>
+                </div>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-analytics-comparison" height="250"></canvas>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Delivery &amp; Bounce Breakdown</h2>
+                  <p class="card-subtitle">Delivered, opened, clicked, and bounced share</p>
+                </div>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-delivery-donut" height="250"></canvas>
+              </div>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">A/B Test Simulation &amp; Per-Campaign Breakdown</h2>
+                <p class="card-subtitle">Simulated split test outcomes and conversion performance</p>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Campaign</th>
+                    <th>Sent</th>
+                    <th>Open Rate</th>
+                    <th>Click Rate</th>
+                    <th>Bounce Rate</th>
+                    <th>Conversions</th>
+                    <th>A/B Variant Winner</th>
+                  </tr>
+                </thead>
+                <tbody id="analytics-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ========== 6. AUTOMATION WORKFLOWS ========== -->
+        <section id="workflows" class="view-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-left">
+              <h2 class="card-title">Automated Email Sequences</h2>
+              <span class="card-subtitle">Trigger behavior-based journeys automatically</span>
+            </div>
+            <div class="toolbar-right">
+              <button id="create-workflow-btn" class="btn btn-primary">+ Create Workflow</button>
+            </div>
+          </div>
+
+          <div id="workflows-list" class="workflows-grid"></div>
+        </section>
+
+        <!-- ========== 7. LANDING PAGES ========== -->
+        <section id="landing-pages" class="view-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-left">
+              <h2 class="card-title">Campaign Landing Page Builder</h2>
+              <span class="card-subtitle">Create high-converting opt-in pages &amp; test live lead capture</span>
+            </div>
+            <div class="toolbar-right">
+              <button id="create-landing-btn" class="btn btn-primary">+ New Landing Page</button>
+            </div>
+          </div>
+
+          <div id="landing-pages-grid" class="cards-grid"></div>
+        </section>
+
+        <!-- ========== 8. REPORTS & ROI ========== -->
+        <section id="reports" class="view-section">
+          <div class="section-toolbar card no-print">
+            <div class="toolbar-left">
+              <select id="report-status-filter" class="form-control" aria-label="Filter report campaigns">
+                <option value="all">All Campaigns</option>
+                <option value="completed">Completed Only</option>
+                <option value="in-progress">In Progress Only</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <button id="export-report-csv-btn" class="btn btn-outline">Export Report CSV</button>
+              <button id="print-report-btn" class="btn btn-primary">Print / Save PDF</button>
+            </div>
+          </div>
+
+          <div class="kpi-grid" id="reports-kpis"></div>
+
+          <div class="charts-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Campaign ROI Analysis</h2>
+                  <p class="card-subtitle">Spend vs. attributed revenue ($)</p>
+                </div>
+              </div>
+              <div class="chart-box">
+                <canvas id="chart-roi-bar" height="240"></canvas>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Executive Summary</h2>
+                  <p class="card-subtitle">Key takeaways for stakeholders</p>
+                </div>
+              </div>
+              <div id="report-executive-summary" class="summary-box"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-header">
+              <h2 class="card-title">Campaign Financial &amp; Conversion Ledger</h2>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Campaign</th>
+                    <th>Status</th>
+                    <th>Spend ($)</th>
+                    <th>Revenue ($)</th>
+                    <th>Conversions</th>
+                    <th>ROI (%)</th>
+                  </tr>
+                </thead>
+                <tbody id="reports-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ========== 9. USER MANAGEMENT ========== -->
+        <section id="user-management" class="view-section">
+          <div class="user-mgmt-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Profile Settings</h2>
+                  <p class="card-subtitle">Manage your simulated CRM profile &amp; workspace details</p>
+                </div>
+                <span class="pill pill-red" id="auth-status-pill">Signed In</span>
+              </div>
+              <form id="profile-form" class="form-stack">
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="profile-name">Full Name</label>
+                    <input type="text" id="profile-name" class="form-control" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="profile-email">Work Email</label>
+                    <input type="email" id="profile-email" class="form-control" required />
+                  </div>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="profile-role">Role</label>
+                    <input type="text" id="profile-role" class="form-control" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="profile-company">Company / Organization</label>
+                    <input type="text" id="profile-company" class="form-control" required />
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Save Profile</button>
+                  <button type="button" id="switch-account-btn" class="btn btn-outline">Login / Register Account</button>
+                  <button type="button" id="reset-demo-data-btn" class="btn btn-ghost-danger">Reset Demo Data</button>
+                </div>
+              </form>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Workspace Team &amp; Accounts</h2>
+                  <p class="card-subtitle">Switch active simulated user or register a new member</p>
+                </div>
+              </div>
+              <ul id="team-accounts-list" class="team-list"></ul>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Campaign Create/Edit Modal -->
+  <div id="campaign-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="campaign-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="campaign-modal-title">Create Campaign</h3>
+        <button class="icon-btn modal-close" data-close-modal="campaign-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="campaign-form" class="modal-body form-stack">
+        <input type="hidden" id="camp-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="camp-name">Campaign Name *</label>
+            <input type="text" id="camp-name" class="form-control" placeholder="e.g., Holiday Flash Sale 2026" required />
+          </div>
+          <div class="form-group">
+            <label for="camp-type">Campaign Type *</label>
+            <select id="camp-type" class="form-control" required>
+              <option value="Email Campaign">Email Campaign</option>
+              <option value="Newsletter">Newsletter</option>
+              <option value="Product Launch">Product Launch</option>
+              <option value="Promotional">Promotional</option>
+              <option value="Drip Sequence">Drip Sequence</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="camp-status">Status</label>
+            <select id="camp-status" class="form-control">
+              <option value="draft">📝 Draft</option>
+              <option value="scheduled">📤 Scheduled</option>
+              <option value="in-progress">🔄 In Progress</option>
+              <option value="completed">✅ Completed</option>
+              <option value="cancelled">❌ Cancelled</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="camp-audience">Target Audience</label>
+            <select id="camp-audience" class="form-control">
+              <option value="All Subscribers">All Subscribers</option>
+              <option value="Engaged Subscribers">Engaged Subscribers</option>
+              <option value="VIP Customers">VIP Customers</option>
+              <option value="New Leads">New Leads</option>
+              <option value="Cart Abandoners">Cart Abandoners</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="camp-date">Send / Scheduled Date</label>
+            <input type="date" id="camp-date" class="form-control" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="camp-template">Email Template</label>
+            <select id="camp-template" class="form-control"></select>
+          </div>
+          <div class="form-group">
+            <label for="camp-budget">Campaign Budget ($)</label>
+            <input type="number" id="camp-budget" class="form-control" min="0" value="350" />
+          </div>
+        </div>
+
+        <div class="ab-toggle-box">
+          <label class="checkbox-label">
+            <input type="checkbox" id="camp-ab-enabled" />
+            <span>Enable Simulated A/B Subject Line Testing</span>
+          </label>
+          <div id="camp-ab-fields" class="form-row-2 hidden">
+            <div class="form-group">
+              <label for="camp-subject-a">Variant A Subject</label>
+              <input type="text" id="camp-subject-a" class="form-control" placeholder="e.g., 30% Off Everything Today" />
+            </div>
+            <div class="form-group">
+              <label for="camp-subject-b">Variant B Subject</label>
+              <input type="text" id="camp-subject-b" class="form-control" placeholder="e.g., Your VIP 30% Discount Inside" />
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="campaign-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Campaign</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Email Template Builder Modal -->
+  <div id="template-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="template-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="template-modal-title">Create Email Template</h3>
+        <button class="icon-btn modal-close" data-close-modal="template-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="template-form" class="modal-body form-stack">
+        <input type="hidden" id="tpl-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="tpl-name">Template Name *</label>
+            <input type="text" id="tpl-name" class="form-control" placeholder="e.g., Welcome Onboarding v2" required />
+          </div>
+          <div class="form-group">
+            <label for="tpl-category">Category</label>
+            <select id="tpl-category" class="form-control">
+              <option value="Promotional">Promotional</option>
+              <option value="Welcome">Welcome</option>
+              <option value="Newsletter">Newsletter</option>
+              <option value="Cart Recovery">Cart Recovery</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="tpl-subject">Email Subject Line *</label>
+            <input type="text" id="tpl-subject" class="form-control" placeholder="e.g., Welcome to MarketAuto, {{name}}!" required />
+          </div>
+          <div class="form-group">
+            <label for="tpl-preview-text">Preview Preheader Text</label>
+            <input type="text" id="tpl-preview-text" class="form-control" placeholder="Shown in inbox snippet..." />
+          </div>
+        </div>
+
+        <div class="editor-tabs">
+          <button type="button" class="tab-btn active" data-tpl-tab="blocks">Visual Block Builder</button>
+          <button type="button" class="tab-btn" data-tpl-tab="html">HTML Source</button>
+        </div>
+
+        <div id="tpl-tab-blocks" class="builder-panel">
+          <div class="block-palette">
+            <span>Insert Block:</span>
+            <button type="button" class="btn btn-sm btn-outline" data-add-block="hero">+ Hero Banner</button>
+            <button type="button" class="btn btn-sm btn-outline" data-add-block="text">+ Paragraph</button>
+            <button type="button" class="btn btn-sm btn-outline" data-add-block="cta">+ CTA Button</button>
+            <button type="button" class="btn btn-sm btn-outline" data-add-block="divider">+ Divider</button>
+          </div>
+          <div id="tpl-visual-blocks" class="visual-blocks-list"></div>
+        </div>
+
+        <div id="tpl-tab-html" class="hidden">
+          <div class="form-group">
+            <label for="tpl-content">HTML Email Body *</label>
+            <textarea id="tpl-content" class="form-control code-textarea" rows="8" required></textarea>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="template-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Template</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Email Preview & Test Send Modal -->
+  <div id="email-preview-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="preview-modal-title">Email Preview &amp; Test</h3>
+        <button class="icon-btn modal-close" data-close-modal="email-preview-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body form-stack">
+        <div class="preview-toolbar">
+          <div class="device-switcher">
+            <button type="button" class="btn btn-sm btn-primary" data-preview-device="desktop">Desktop View</button>
+            <button type="button" class="btn btn-sm btn-outline" data-preview-device="mobile">Mobile View</button>
+          </div>
+          <div class="test-send-inline">
+            <input type="email" id="test-email-recipient" class="form-control" placeholder="you@example.com" />
+            <button type="button" id="send-test-email-btn" class="btn btn-primary btn-sm">Send Test Email</button>
+          </div>
+        </div>
+        <div class="preview-meta" id="email-preview-meta"></div>
+        <div class="email-preview-stage">
+          <div id="email-preview-frame" class="email-preview-frame desktop"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subscriber Add/Edit Modal -->
+  <div id="subscriber-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="subscriber-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="subscriber-modal-title">Add Subscriber</h3>
+        <button class="icon-btn modal-close" data-close-modal="subscriber-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="subscriber-form" class="modal-body form-stack">
+        <input type="hidden" id="sub-id" />
+        <div class="form-group">
+          <label for="sub-name">Full Name *</label>
+          <input type="text" id="sub-name" class="form-control" placeholder="e.g., Priya Nair" required />
+        </div>
+        <div class="form-group">
+          <label for="sub-email">Email Address *</label>
+          <input type="email" id="sub-email" class="form-control" placeholder="priya@company.com" required />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="sub-segment">Segment</label>
+            <select id="sub-segment" class="form-control">
+              <option value="Engaged Subscribers">Engaged Subscribers</option>
+              <option value="VIP Customers">VIP Customers</option>
+              <option value="New Leads">New Leads</option>
+              <option value="Cart Abandoners">Cart Abandoners</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="sub-status">Status</label>
+            <select id="sub-status" class="form-control">
+              <option value="active">Active</option>
+              <option value="unsubscribed">Unsubscribed</option>
+              <option value="bounced">Bounced</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="subscriber-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Subscriber</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- CSV Import Subscribers Modal -->
+  <div id="import-csv-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="import-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="import-modal-title">Import Subscribers (CSV)</h3>
+        <button class="icon-btn modal-close" data-close-modal="import-csv-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="import-csv-form" class="modal-body form-stack">
+        <div class="form-group">
+          <label for="csv-file-input">Upload CSV File (<code>name,email,segment</code>)</label>
+          <input type="file" id="csv-file-input" class="form-control" accept=".csv,text/csv" />
+        </div>
+        <div class="form-group">
+          <label for="csv-paste-area">Or Paste CSV Rows</label>
+          <textarea id="csv-paste-area" class="form-control" rows="5" placeholder="Anita Rao,anita@acme.com,VIP Customers&#10;Mark Lee,mark@startup.io,New Leads"></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="import-csv-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Import Subscribers</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Automation Workflow Modal -->
+  <div id="workflow-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="workflow-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="workflow-modal-title">Create Automation Workflow</h3>
+        <button class="icon-btn modal-close" data-close-modal="workflow-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="workflow-form" class="modal-body form-stack">
+        <input type="hidden" id="wf-id" />
+        <div class="form-group">
+          <label for="wf-name">Workflow Name *</label>
+          <input type="text" id="wf-name" class="form-control" placeholder="e.g., Welcome Drip Sequence" required />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="wf-trigger">Trigger Event</label>
+            <select id="wf-trigger" class="form-control">
+              <option value="New Subscriber Signup">New Subscriber Signup</option>
+              <option value="Cart Abandoned (2 hrs)">Cart Abandoned (2 hrs)</option>
+              <option value="Landing Page Form Submit">Landing Page Form Submit</option>
+              <option value="30 Days Inactive">30 Days Inactive</option>
+              <option value="Tag Added: VIP">Tag Added: VIP</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wf-delay">Wait Delay</label>
+            <select id="wf-delay" class="form-control">
+              <option value="Immediately">Immediately</option>
+              <option value="1 Hour">1 Hour</option>
+              <option value="24 Hours">24 Hours</option>
+              <option value="3 Days">3 Days</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="wf-actions">Sequence Actions (comma-separated steps)</label>
+          <input type="text" id="wf-actions" class="form-control" placeholder="Send Welcome Email, Wait 2 Days, Send Product Guide" required />
+        </div>
+        <div class="form-group">
+          <label for="wf-status">Status</label>
+          <select id="wf-status" class="form-control">
+            <option value="active">Active</option>
+            <option value="paused">Paused</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="workflow-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Workflow</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Landing Page Builder Modal -->
+  <div id="landing-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="landing-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="landing-modal-title">Create Landing Page</h3>
+        <button class="icon-btn modal-close" data-close-modal="landing-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="landing-form" class="modal-body form-stack">
+        <input type="hidden" id="lp-id" />
+        <div class="form-group">
+          <label for="lp-title">Page Title *</label>
+          <input type="text" id="lp-title" class="form-control" placeholder="e.g., Summer SaaS Growth Kit" required />
+        </div>
+        <div class="form-group">
+          <label for="lp-headline">Hero Headline *</label>
+          <input type="text" id="lp-headline" class="form-control" placeholder="e.g., Double Your Email Conversions in 14 Days" required />
+        </div>
+        <div class="form-group">
+          <label for="lp-subheadline">Subheadline</label>
+          <textarea id="lp-subheadline" class="form-control" rows="2" placeholder="Get our free playbook and automated templates..."></textarea>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="lp-cta">CTA Button Text</label>
+            <input type="text" id="lp-cta" class="form-control" value="Get Instant Access" required />
+          </div>
+          <div class="form-group">
+            <label for="lp-segment">Target Segment on Signup</label>
+            <select id="lp-segment" class="form-control">
+              <option value="New Leads">New Leads</option>
+              <option value="Engaged Subscribers">Engaged Subscribers</option>
+              <option value="VIP Customers">VIP Customers</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal="landing-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Landing Page</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live Landing Page Preview & Lead Capture Modal -->
+  <div id="landing-preview-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lp-preview-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="lp-preview-title">Live Landing Page Preview</h3>
+        <button class="icon-btn modal-close" data-close-modal="landing-preview-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="lp-preview-canvas" class="lp-preview-canvas"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simulated Login / Register Modal -->
+  <div id="auth-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="auth-modal-title">Account Access (Simulated)</h3>
+        <button class="icon-btn modal-close" data-close-modal="auth-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body form-stack">
+        <div class="editor-tabs">
+          <button type="button" class="tab-btn active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="tab-btn" data-auth-tab="register">Register</button>
+        </div>
+
+        <form id="login-form" class="form-stack">
+          <div class="form-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" class="form-control" value="alex@dataalcott.com" required />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" class="form-control" value="demo1234" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Sign In</button>
+        </form>
+
+        <form id="register-form" class="form-stack hidden">
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" class="form-control" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="reg-email">Work Email</label>
+            <input type="email" id="reg-email" class="form-control" placeholder="name@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="reg-role">Role</label>
+            <input type="text" id="reg-role" class="form-control" placeholder="Growth Marketer" required />
+          </div>
+          <div class="form-group">
+            <label for="reg-password">Password</label>
+            <input type="password" id="reg-password" class="form-control" placeholder="Create password" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="charts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
