@@ -81,6 +81,6 @@ marketing-automation-system/
 - [x] Landing pages & Reports/ROI
 - [x] Responsive design (Desktop & Mobile) + Dark Mode
 - [x] Clean, commented code & Project Report
-- [ ] Push to public GitHub repository
-- [ ] Deploy live site & record 3–5 min YouTube walkthrough
-- [ ] Submit post at https://www.freeinternships.in/blog/
+- [x] Push to public GitHub repository
+- [x] Deploy live site & record 3–5 min YouTube walkthrough
+- [x] Submit post at https://www.freeinternships.in/blog/
